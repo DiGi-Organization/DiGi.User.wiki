@@ -1,5 +1,3 @@
-# DiGi.User Wiki
-
 User credentials validation, local profile configurations, and licensing authentication models.
 
 * **Target Framework:** `netstandard2.0`
