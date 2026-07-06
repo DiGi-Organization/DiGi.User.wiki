@@ -2,6 +2,8 @@
 
 User credentials validation, local profile configurations, and licensing authentication models.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 
